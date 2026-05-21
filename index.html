@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<canvas id="fireworksCanvas"></canvas>
+
+<body>
+
+<!-- LOGIN -->
+<div id="login">
+  <div class="card">
+    <h2>🔒 Enter Access</h2>
+
+    <input id="user" placeholder="Username">
+    <input id="pass" type="password" placeholder="Password">
+
+    <button onclick="login()">Enter</button>
+
+    <p id="msg"></p>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div id="intro" class="hidden">
+  <h1>Loading Surprise for OnlyTheLeast 🎂</h1>
+</div>
+
+<!-- MAIN -->
+<div id="main" class="hidden">
+
+  <!-- MUSIC (IMPORTANT: must be user-triggered) -->
+  <audio id="music" loop>
+    <source src="assets/music/bg.mp3" type="audio/mp3">
+  </audio>
+
+  <div class="topbar">
+    <button onclick="toggleMusic()">🎵 Music</button>
+    <button onclick="confetti()">🎉 Surprise</button>
+  </div>
+
+<section class="messages">
+  <h2>💌 Surprise Messages</h2>
+
+  <div id="messageContainer"></div>
+
+  <button onclick="spawnMessage()">Generate Surprise Message</button>
+</section>
+
+  <section class="hero">
+    <h1>Happy Birthday 🎂</h1>
+    <h2>OnlyTheLeast</h2>
+    <p>21 / 05 / 2010</p>
+  </section>
+
+  <section class="gift">
+    <h2>🎁 Open Gift</h2>
+    <div class="box" onclick="openGift()">🎁</div>
+  </section>
+
+  <section class="message">
+    <p id="text"></p>
+  </section>
+
+  <section class="gallery">
+    <img src="assets/images/img1.png" onclick="zoom(this)">
+    <img src="assets/images/img2.png" onclick="zoom(this)">
+    <img src="assets/images/img3.png" onclick="zoom(this)">
+    <img src="assets/images/img4.png" onclick="zoom(this)">
+  </section>
+
+</div>
+
+<!-- MODAL -->
+<div id="modal" onclick="closeModal()">
+  <img id="modalImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #0b0b14, #000);
+  color: white;
+  text-align: center;
+}
+
+/* LOGIN */
+#login {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+/* HIDDEN */
+.hidden {
+  display: none;
+}
+
+/* TOPBAR */
+.topbar {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+}
+
+/* HERO */
+.hero {
+  margin-top: 80px;
+}
+
+/* GIFT */
+.box {
+  font-size: 80px;
+  cursor: pointer;
+  animation: float 2s infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* MODAL */
+#modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+#modal img {
+  max-width: 80%;
+}
+
+/* FIREWORKS CANVAS */
+#fireworksCanvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+}
+
+/* ===== MESSAGES SECTION ===== */
+.messages {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* container */
+#messageContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* message card */
+.msgCard {
+  background: rgba(255,255,255,0.08);
+  padding: 12px;
+  border-radius: 12px;
+  width: 160px;
+  cursor: pointer;
+  transition: 0.3s;
+  backdrop-filter: blur(6px);
+}
+
+.msgCard:hover {
+  transform: scale(1.1) rotate(1deg);
+  background: rgba(255,255,255,0.15);
+}
+
+/* expanded message */
+.msgCard.open {
+  width: 220px;
+  background: rgba(255,255,255,0.2);
+}
